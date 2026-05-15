@@ -1,0 +1,144 @@
+## 1. Classe Celular
+
+Crie uma classe **Celular** com os atributos:
+
+* Marca
+* Modelo
+* Bateria
+
+Crie métodos:
+
+* Ligar()
+* Carregar()
+* MostrarStatus()
+
+---
+## 2. Classe Filme
+
+Crie uma classe **Filme** com:
+
+* Título
+* Gênero
+* Duração
+
+Crie métodos:
+
+* ExibirInformacoes()
+* IniciarFilme()
+
+---
+## 3. Classe Jogo
+
+Crie uma classe **Jogo** com:
+
+* Nome
+* Plataforma
+* Pontuacao
+
+Crie métodos:
+
+* Jogar()
+* SalvarProgresso()
+* MostrarPontuacao()
+
+---
+## 4. Classe Carro
+
+Crie uma classe **Carro** com:
+
+* Marca
+* Modelo
+* VelocidadeAtual
+
+Crie métodos:
+
+* Acelerar()
+* Frear()
+* ExibirVelocidade()
+
+---
+## 5. Classe Aluno
+
+Crie uma classe **Aluno** com:
+
+* Nome
+* Nota1
+* Nota2
+
+Crie método para:
+
+* Calcular média
+* Verificar se aprovado (média >= 7)
+
+---
+## 6. Classe Retangulo
+
+Crie uma classe **Retangulo** com:
+
+* Base
+* Altura
+
+Crie métodos:
+
+* CalcularÁrea()
+* CalcularPerímetro()
+
+---
+## 7. Classe Funcionario
+
+Crie uma classe **Funcionario** com:
+
+* Nome
+* Salário
+
+Crie método para:
+
+* Aumentar salário em porcentagem
+* Exibir dados
+
+---
+## 8. Classe Livro
+
+Crie uma classe **Livro** com:
+
+* Título
+* Autor
+* Disponivel (true/false)
+
+Crie métodos:
+
+* Emprestar livro
+* Devolver livro
+
+---
+## 9. Classe Animal
+
+Crie uma classe **Animal** com:
+
+* Nome
+* Espécie
+
+Crie método:
+
+* EmitirSom()
+
+(Exemplo: Cachorro = Au Au, Gato = Miau)
+
+---
+## 10. Classe Pedido
+
+Crie uma classe **Pedido** com:
+
+* Número
+* Produto
+* Quantidade
+* PreçoUnitario
+
+Crie método:
+
+* CalcularTotal()
+
+--
+TESTE
+Crie uma classe **SistemaLoja** que permita cadastrar vários produtos em uma lista e mostrar todos eles.
+---
